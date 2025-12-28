@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: rbac
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/rbac_db
+    username: postgres
+    password: root
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8080
+
+jwt:
+  secret: mysecretkeymysecretkeymysecretkey
+  expiration: 3600000
+
+logging:
+  level:
+    org.springframework.security: DEBUG
